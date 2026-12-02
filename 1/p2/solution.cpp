@@ -3,7 +3,7 @@
 #include <unordered_map>
 #include <queue>
 
-// This problem is about multiplying the three most common IDs.
+// This problem is about multiplying the least most common IDs.
 // 76*57*43=186276
 
 int main() {
